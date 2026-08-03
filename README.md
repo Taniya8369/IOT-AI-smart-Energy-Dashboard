@@ -1,4 +1,12 @@
-# IoT + AI Smart Energy Dashboard
+# # ⚡ IoT AI Smart Energy Dashboard
+
+### Smart Energy Monitoring and AI-based Power Prediction using ESP32, ThingSpeak and Machine Learning
+
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![ESP32](https://img.shields.io/badge/ESP32-IoT-green)
+![ThingSpeak](https://img.shields.io/badge/ThingSpeak-Cloud-red)
+![Machine Learning](https://img.shields.io/badge/Machine-Learning-orange)
+![GitHub](https://img.shields.io/badge/GitHub-Repository-black)
 
 ## Project Overview
 The IoT AI Smart Energy Dashboard is a smart energy monitoring system that combines IoT and Artificial Intelligence to monitor electricity usage, predict future energy consumption, and visualize data in real time.
