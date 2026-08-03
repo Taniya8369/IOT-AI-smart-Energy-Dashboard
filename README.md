@@ -1,20 +1,23 @@
 # IoT + AI Smart Energy Dashboard
 
 ## Project Overview
-This project is an IoT-based Smart Energy Dashboard that collects sensor data from ESP32, sends it to ThingSpeak, and uses Machine Learning to predict power consumption.
+The IoT AI Smart Energy Dashboard is a smart energy monitoring system that combines IoT and Artificial Intelligence to monitor electricity usage, predict future energy consumption, and visualize data in real time.
 
 ## Features
-- Real-time sensor data monitoring
-- Data visualization using graphs
-- Power consumption prediction
+- Real-time energy monitoring
+- AI-based power consumption prediction
+- Energy dataset analysis
+- Interactive dashboard
+- Graphical visualization
+- Circuit simulation using Wokwi
 - Machine Learning using Linear Regression
 - ThingSpeak cloud integration
 
 ## Hardware Used
 - ESP32
 - Voltage/Current Sensor
-- WiFi Module
-
+- LED and BUZZER
+  
 ## Software Used
 - Arduino IDE
 - Google Colab
@@ -39,3 +42,7 @@ Model: Linear Regression
 - Electricity Bill Prediction
 - Real-time Dashboard
 - Mobile Application Integration
+
+## Author
+- Taniya
+- B.Tech Electronics and Communication Engineering
